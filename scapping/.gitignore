@@ -1,0 +1,9 @@
+# ---- ENVIRONNEMENTS ----
+
+*.env
+*.venv
+
+*.db
+*.sqlite3
+*.sqlite
+*.csv
